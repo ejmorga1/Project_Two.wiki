@@ -10,7 +10,7 @@
 
 **Views**
 
-   public
+- **public**
     - read posts
     - comment on posts
     - share posts via social media
@@ -23,7 +23,6 @@
     - create new posts
     - add media
     - delete posts
-    - 
     
 
 **Blog Requirements** 
@@ -31,5 +30,5 @@
 - Create an article
 - Create a title
 - select the author
-- 
+
 
