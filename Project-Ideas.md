@@ -3,6 +3,7 @@
 **Basic Features**
 
 - search
+    - categories
 - log-in
 - authors
 - guest commenting
