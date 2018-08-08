@@ -24,7 +24,8 @@
     - create new posts
     - add media
     - delete posts
-    
+
+    -a stat tracker( to track the number of views for instance, location of viewer, and time of viewing)
 
 **Blog Requirements** 
 
