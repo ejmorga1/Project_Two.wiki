@@ -1,6 +1,4 @@
 
-#### Project Proposal
-
 **Project Concept**
 _____
 
